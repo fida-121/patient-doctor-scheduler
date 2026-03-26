@@ -55,7 +55,7 @@ patient-doctor-scheduler/
 ├── .gitignore
 ├── docs/
 │   ├── Project_Report.pdf
-│   ├── Flow_chart.png
+│   ├── Flow_Chart.png
 │   └── UI.png
 ```
 
@@ -71,7 +71,7 @@ patient-doctor-scheduler/
 
 ## 🔄 Flowchart
 
-![Flowchart](docs/Flow_chart.png)
+![Flowchart](docs/Flow_Chart.png)
 
 ---
 
